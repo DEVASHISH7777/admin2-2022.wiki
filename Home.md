@@ -14,7 +14,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
 | **Analyse**  |  Devashish (2*)  | Mark (3*)  | Mark  | Liam  | Liam  | Devashish  |
-| **Configuration**  |   |   |   |   |   |   |
+| **Configuration**  | Devashish  | Mark  | Devashish  | Liam  | Mark  |   Liam |
 | **Documentation**  |   |   |   |   |   |   |
 | **Sécurisation**  |   |   |   |   |   |   |
 
